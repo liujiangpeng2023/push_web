@@ -1,0 +1,27 @@
+{
+  "name": "log-monitoring-system",
+  "version": "1.0.0",
+  "description": "实时日志监控系统 - 支持Web界面查看和API推送",
+  "main": "simple_server.js",
+  "scripts": {
+    "start": "node simple_server.js",
+    "dev": "node simple_server.js",
+    "docker:build": "docker build -t log-system .",
+    "docker:run": "docker run -d -p 5555:3000 --name log-system log-system",
+    "docker:compose": "docker-compose up -d"
+  },
+  "keywords": [
+    "日志监控",
+    "实时日志",
+    "Web界面",
+    "API推送",
+    "Node.js"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
